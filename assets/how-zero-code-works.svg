@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
 <rect width="1600" height="560" rx="28" fill="#171916"/>
 <text x="80" y="90" fill="#a8aa8a" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" letter-spacing="5">ZERO CODE / SYSTEM WORKFLOW</text>
-<text x="80" y="155" fill="#ffffff" font-family="Inter,Helvetica,Arial,sans-serif" font-size="48" font-weight="700">From human intent to a verified prototype</text>
+<text x="80" y="155" fill="#f2f0e7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="48" font-weight="700">From human intent to a verified prototype</text>
 <g font-family="Inter,Helvetica,Arial,sans-serif" text-anchor="middle">
 <g fill="#252822" stroke="#a8aa8a" stroke-width="2">
 <rect x="70" y="250" width="205" height="145" rx="18"/><rect x="330" y="250" width="205" height="145" rx="18"/><rect x="590" y="250" width="205" height="145" rx="18"/><rect x="850" y="250" width="205" height="145" rx="18"/><rect x="1110" y="250" width="205" height="145" rx="18"/><rect x="1370" y="250" width="160" height="145" rx="18"/>
