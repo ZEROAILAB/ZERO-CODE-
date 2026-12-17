@@ -1,5 +1,11 @@
 # Safety Principles
 
+## Trust boundaries
+
+![ZERO CODE security model](../assets/zero-code-security-model.svg)
+
+The diagram describes intended boundaries between the user's workspace, the platform control plane, and the isolated code-execution environment. It is a design target, not a security certification.
+
 ZERO CODE is intended for people who may not understand the technical consequences of generated software. The product must make risks visible.
 
 - Never execute generated code on the host system or production infrastructure without isolation.
