@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560">
+<rect width="1500" height="560" rx="26" fill="#20211f"/>
+<text x="80" y="90" fill="#b4b89c" font-family="Arial" font-size="22" letter-spacing="5">ZERO CODE / CONTRIBUTION WORKFLOW</text>
+<text x="80" y="155" fill="#f3f1e9" font-family="Arial" font-size="48" font-weight="700">How research and code changes enter the project</text>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#30312c" stroke="#b4b89c" stroke-width="2"><rect x="80" y="245" width="240" height="145" rx="16"/><rect x="420" y="245" width="240" height="145" rx="16"/><rect x="760" y="245" width="240" height="145" rx="16"/><rect x="1100" y="245" width="320" height="145" rx="16"/></g>
+<g fill="#b4b89c" font-size="20" font-weight="700"><text x="200" y="295">01 / DISCUSS</text><text x="540" y="295">02 / PROPOSE</text><text x="880" y="295">03 / REVIEW</text><text x="1260" y="295">04 / MERGE</text></g>
+<g fill="#f3f1e9" font-size="23"><text x="200" y="345">Open an issue</text><text x="540" y="345">Describe evidence</text><text x="880" y="345">Test and inspect</text><text x="1260" y="345">Document decision</text></g>
+<g stroke="#b4b89c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M325 317h85l-14-14m14 14-14 14M665 317h85l-14-14m14 14-14 14M1005 317h85l-14-14m14 14-14 14"/></g>
+</g>
+<text x="80" y="465" fill="#c9c7bd" font-family="Arial" font-size="20">Every change should include scope, rationale, verification steps, and known limitations.</text>
+</svg>
