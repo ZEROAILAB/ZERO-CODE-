@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820">
-<rect width="1500" height="820" rx="28" fill="#20211f"/>
-<text x="90" y="105" fill="#b4b89c" font-family="Arial" font-size="22" letter-spacing="5">ZERO CODE / APPLICATION SCOPE</text>
-<text x="90" y="175" fill="#ffffff" font-family="Arial" font-size="52" font-weight="700">What is ZERO CODE for?</text>
-<text x="90" y="225" fill="#c9c7bd" font-family="Arial" font-size="24">A human-supervised system for turning requirements into reviewable digital products.</text>
-<g font-family="Arial" text-anchor="middle">
-<rect x="90" y="320" width="390" height="330" rx="22" fill="#30312c" stroke="#527b70" stroke-width="2"/>
-<circle cx="285" cy="405" r="55" fill="#b4b89c" fill-opacity=".15" stroke="#b4b89c" stroke-width="3"/>
-<path d="M245 420h80M255 395h60M265 370h40" stroke="#d8d6c8" stroke-width="8" stroke-linecap="round"/>
+<rect width="1500" height="820" rx="28" fill="#171916"/>
+<text x="90" y="105" fill="#a8aa8a" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" letter-spacing="5">ZERO CODE / APPLICATION SCOPE</text>
+<text x="90" y="175" fill="#ffffff" font-family="Inter,Helvetica,Arial,sans-serif" font-size="52" font-weight="700">What is ZERO CODE for?</text>
+<text x="90" y="225" fill="#c4c2b7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="24">A human-supervised system for turning requirements into reviewable digital products.</text>
+<g font-family="Inter,Helvetica,Arial,sans-serif" text-anchor="middle">
+<rect x="90" y="320" width="390" height="330" rx="22" fill="#252822" stroke="#858875" stroke-width="2"/>
+<circle cx="285" cy="405" r="55" fill="#a8aa8a" fill-opacity=".15" stroke="#a8aa8a" stroke-width="3"/>
+<path d="M245 420h80M255 395h60M265 370h40" stroke="#d8d5c5" stroke-width="8" stroke-linecap="round"/>
 <text x="285" y="510" fill="#ffffff" font-size="30" font-weight="700">Small businesses</text>
-<text x="285" y="555" fill="#c9c7bd" font-size="21">Catalogues, websites,</text><text x="285" y="585" fill="#c9c7bd" font-size="21">enquiry and order forms</text>
-<rect x="555" y="320" width="390" height="330" rx="22" fill="#30312c" stroke="#527b70" stroke-width="2"/>
-<circle cx="750" cy="405" r="55" fill="#b4b89c" fill-opacity=".15" stroke="#b4b89c" stroke-width="3"/>
-<path d="M720 370h60v72h-60zM732 386h36M732 401h36M732 416h24" fill="none" stroke="#d8d6c8" stroke-width="5"/>
+<text x="285" y="555" fill="#c4c2b7" font-size="21">Catalogues, websites,</text><text x="285" y="585" fill="#c4c2b7" font-size="21">enquiry and order forms</text>
+<rect x="555" y="320" width="390" height="330" rx="22" fill="#252822" stroke="#858875" stroke-width="2"/>
+<circle cx="750" cy="405" r="55" fill="#a8aa8a" fill-opacity=".15" stroke="#a8aa8a" stroke-width="3"/>
+<path d="M720 370h60v72h-60zM732 386h36M732 401h36M732 416h24" fill="none" stroke="#d8d5c5" stroke-width="5"/>
 <text x="750" y="510" fill="#ffffff" font-size="30" font-weight="700">Students &amp; educators</text>
-<text x="750" y="555" fill="#c9c7bd" font-size="21">Learning projects, prototypes,</text><text x="750" y="585" fill="#c9c7bd" font-size="21">and classroom tools</text>
-<rect x="1020" y="320" width="390" height="330" rx="22" fill="#30312c" stroke="#527b70" stroke-width="2"/>
-<circle cx="1215" cy="405" r="55" fill="#b4b89c" fill-opacity=".15" stroke="#b4b89c" stroke-width="3"/>
-<path d="M1185 425l30-50 30 50zM1200 410h30" fill="none" stroke="#d8d6c8" stroke-width="5" stroke-linejoin="round"/>
+<text x="750" y="555" fill="#c4c2b7" font-size="21">Learning projects, prototypes,</text><text x="750" y="585" fill="#c4c2b7" font-size="21">and classroom tools</text>
+<rect x="1020" y="320" width="390" height="330" rx="22" fill="#252822" stroke="#858875" stroke-width="2"/>
+<circle cx="1215" cy="405" r="55" fill="#a8aa8a" fill-opacity=".15" stroke="#a8aa8a" stroke-width="3"/>
+<path d="M1185 425l30-50 30 50zM1200 410h30" fill="none" stroke="#d8d5c5" stroke-width="5" stroke-linejoin="round"/>
 <text x="1215" y="510" fill="#ffffff" font-size="30" font-weight="700">Founders &amp; communities</text>
-<text x="1215" y="555" fill="#c9c7bd" font-size="21">Idea validation, portals,</text><text x="1215" y="585" fill="#c9c7bd" font-size="21">and simple internal tools</text>
+<text x="1215" y="555" fill="#c4c2b7" font-size="21">Idea validation, portals,</text><text x="1215" y="585" fill="#c4c2b7" font-size="21">and simple internal tools</text>
 </g>
-<text x="90" y="740" fill="#99988f" font-family="Arial" font-size="20">INITIAL SCOPE: bounded, low-risk software tasks. Human review remains part of the process.</text>
+<text x="90" y="740" fill="#96968b" font-family="Inter,Helvetica,Arial,sans-serif" font-size="20">INITIAL SCOPE: bounded, low-risk software tasks. Human review remains part of the process.</text>
 </svg>
