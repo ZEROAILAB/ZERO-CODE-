@@ -10,6 +10,18 @@ ZERO CODE is an AI-assisted platform concept that aims to help anyone turn ideas
 
 **Status:** Early-stage project. This repository contains the product vision, proposed architecture, safety principles, roadmap, and a small runnable example. It is not yet a complete AI app builder.
 
+## What is ZERO CODE for?
+
+![ZERO CODE application scope](assets/what-zero-code-is-for.svg)
+
+ZERO CODE is intended to help non-programmers create bounded digital tools: small-business websites and catalogues, student projects, and simple portals for founders and community organisations. These are target use cases, not claims of completed product capability.
+
+## How ZERO CODE works
+
+![ZERO CODE workflow](assets/how-zero-code-works.svg)
+
+The proposed workflow moves through six stages: describe the idea, clarify requirements, approve a structured specification, generate a prototype, verify it, and review it with the user.
+
 ## Why ZERO CODE?
 
 People have useful digital ideas, but building software often requires programming knowledge, money, and access to technical teams. ZERO CODE aims to lower that barrier.
@@ -45,6 +57,12 @@ ZERO CODE should clarify the shop name, delivery area, and contact method; propo
 ## Research and development
 
 The 2026 research framework, research questions, proposed architecture, experimental methodology, evaluation measures, and evidence standards are documented in [Research and R&D 2026](research/RESEARCH_AND_RND_2026.md). This is a research plan; experimental findings will be added only when supported by recorded runs and verifiable evidence.
+
+## Research and development cycle
+
+![ZERO 2026 research and development cycle](assets/zero-rnd-cycle-2026.svg)
+
+The R&D cycle separates research questions, engineering implementation, evaluation, and evidence-based documentation. See the [2026 research dossier](research/RESEARCH_AND_RND_2026.md) for the methodology and reporting standards.
 
 ## Repository contents
 
