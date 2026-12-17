@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="850" viewBox="0 0 1500 850">
 <rect width="1500" height="850" rx="28" fill="#171916"/>
 <text x="85" y="95" fill="#a8aa8a" font-family="Inter,Helvetica,Arial,sans-serif" font-size="22" letter-spacing="5">ZERO / 2026 R&amp;D PROGRAMME</text>
-<text x="85" y="165" fill="#ffffff" font-family="Inter,Helvetica,Arial,sans-serif" font-size="50" font-weight="700">Research, implementation, evaluation</text>
+<text x="85" y="165" fill="#f2f0e7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="50" font-weight="700">Research, implementation, evaluation</text>
 <text x="85" y="215" fill="#c4c2b7" font-family="Inter,Helvetica,Arial,sans-serif" font-size="23">A repeatable cycle for turning technical questions into evidence.</text>
 <g font-family="Inter,Helvetica,Arial,sans-serif">
 <rect x="100" y="300" width="570" height="165" rx="20" fill="#252822" stroke="#96968b" stroke-width="2"/>
-<text x="140" y="355" fill="#a8aa8a" font-size="21">01 / RESEARCH</text><text x="140" y="405" fill="#ffffff" font-size="30" font-weight="700">Questions · literature · hypotheses</text>
+<text x="140" y="355" fill="#a8aa8a" font-size="21">01 / RESEARCH</text><text x="140" y="405" fill="#f2f0e7" font-size="30" font-weight="700">Questions · literature · hypotheses</text>
 <rect x="830" y="300" width="570" height="165" rx="20" fill="#252822" stroke="#96968b" stroke-width="2"/>
-<text x="870" y="355" fill="#a8aa8a" font-size="21">02 / DEVELOPMENT</text><text x="870" y="405" fill="#ffffff" font-size="30" font-weight="700">Models · systems · prototypes</text>
+<text x="870" y="355" fill="#a8aa8a" font-size="21">02 / DEVELOPMENT</text><text x="870" y="405" fill="#f2f0e7" font-size="30" font-weight="700">Models · systems · prototypes</text>
 <rect x="830" y="575" width="570" height="165" rx="20" fill="#252822" stroke="#96968b" stroke-width="2"/>
-<text x="870" y="630" fill="#a8aa8a" font-size="21">03 / EVALUATION</text><text x="870" y="680" fill="#ffffff" font-size="30" font-weight="700">Benchmarks · tests · analysis</text>
+<text x="870" y="630" fill="#a8aa8a" font-size="21">03 / EVALUATION</text><text x="870" y="680" fill="#f2f0e7" font-size="30" font-weight="700">Benchmarks · tests · analysis</text>
 <rect x="100" y="575" width="570" height="165" rx="20" fill="#252822" stroke="#96968b" stroke-width="2"/>
-<text x="140" y="630" fill="#a8aa8a" font-size="21">04 / DOCUMENTATION</text><text x="140" y="680" fill="#ffffff" font-size="30" font-weight="700">Evidence · limitations · reports</text>
+<text x="140" y="630" fill="#a8aa8a" font-size="21">04 / DOCUMENTATION</text><text x="140" y="680" fill="#f2f0e7" font-size="30" font-weight="700">Evidence · limitations · reports</text>
 <g stroke="#a8aa8a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M680 382h135l-18-18m18 18-18 18"/><path d="M1115 475v85l-18-18m18 18 18-18"/><path d="M820 657H685l18-18m-18 18 18 18"/><path d="M385 565v-85l-18 18m18-18 18 18"/></g>
 </g>
 <text x="100" y="800" fill="#96968b" font-family="Inter,Helvetica,Arial,sans-serif" font-size="19">Scientific standard: report verified findings separately from hypotheses, planned work, and untested claims.</text>
