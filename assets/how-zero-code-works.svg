@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
-<rect width="1600" height="560" rx="28" fill="#111a20"/>
-<text x="80" y="90" fill="#9ce2c7" font-family="Arial" font-size="22" letter-spacing="5">ZERO CODE / SYSTEM WORKFLOW</text>
+<rect width="1600" height="560" rx="28" fill="#20211f"/>
+<text x="80" y="90" fill="#b4b89c" font-family="Arial" font-size="22" letter-spacing="5">ZERO CODE / SYSTEM WORKFLOW</text>
 <text x="80" y="155" fill="#ffffff" font-family="Arial" font-size="48" font-weight="700">From human intent to a verified prototype</text>
 <g font-family="Arial" text-anchor="middle">
-<g fill="#1e3035" stroke="#8ce0c2" stroke-width="2">
+<g fill="#30312c" stroke="#b4b89c" stroke-width="2">
 <rect x="70" y="250" width="205" height="145" rx="18"/><rect x="330" y="250" width="205" height="145" rx="18"/><rect x="590" y="250" width="205" height="145" rx="18"/><rect x="850" y="250" width="205" height="145" rx="18"/><rect x="1110" y="250" width="205" height="145" rx="18"/><rect x="1370" y="250" width="160" height="145" rx="18"/>
 </g>
-<g fill="#e9f4ef" font-size="24" font-weight="700"><text x="172" y="305">01 · Describe</text><text x="432" y="305">02 · Clarify</text><text x="692" y="305">03 · Specify</text><text x="952" y="305">04 · Generate</text><text x="1212" y="305">05 · Verify</text><text x="1450" y="305">06 · Review</text></g>
-<g fill="#b8cbc4" font-size="17"><text x="172" y="345">Natural language</text><text x="432" y="345">Resolve ambiguity</text><text x="692" y="345">Structured brief</text><text x="952" y="345">Build prototype</text><text x="1212" y="345">Tests + sandbox</text><text x="1450" y="345">Human approval</text></g>
-<g stroke="#8ce0c2" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M280 322h42l-12-12m12 12-12 12M540 322h42l-12-12m12 12-12 12M800 322h42l-12-12m12 12-12 12M1060 322h42l-12-12m12 12-12 12M1320 322h42l-12-12m12 12-12 12"/></g>
+<g fill="#f3f1e9" font-size="24" font-weight="700"><text x="172" y="305">01 · Describe</text><text x="432" y="305">02 · Clarify</text><text x="692" y="305">03 · Specify</text><text x="952" y="305">04 · Generate</text><text x="1212" y="305">05 · Verify</text><text x="1450" y="305">06 · Review</text></g>
+<g fill="#c9c7bd" font-size="17"><text x="172" y="345">Natural language</text><text x="432" y="345">Resolve ambiguity</text><text x="692" y="345">Structured brief</text><text x="952" y="345">Build prototype</text><text x="1212" y="345">Tests + sandbox</text><text x="1450" y="345">Human approval</text></g>
+<g stroke="#b4b89c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M280 322h42l-12-12m12 12-12 12M540 322h42l-12-12m12 12-12 12M800 322h42l-12-12m12 12-12 12M1060 322h42l-12-12m12 12-12 12M1320 322h42l-12-12m12 12-12 12"/></g>
 </g>
-<text x="80" y="470" fill="#9aada6" font-family="Arial" font-size="20">The user can revise the specification at each review stage. Release is never assumed to be automatic.</text>
+<text x="80" y="470" fill="#99988f" font-family="Arial" font-size="20">The user can revise the specification at each review stage. Release is never assumed to be automatic.</text>
 </svg>
