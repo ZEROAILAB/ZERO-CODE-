@@ -1,5 +1,11 @@
 # ZERO CODE Roadmap
 
+## Development phases
+
+![ZERO CODE development roadmap](../assets/zero-code-roadmap.svg)
+
+The visual is a phase overview. The checklist below is the working task list. A milestone should be checked only after implementation and verification evidence are available.
+
 ## Phase 0: Foundation
 - [x] Product vision and audience documented
 - [x] Initial architecture documented
