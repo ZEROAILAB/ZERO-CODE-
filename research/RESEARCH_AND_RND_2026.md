@@ -5,7 +5,7 @@
 **Document type:** Research programme and engineering dossier  
 **Project:** ZERO CODE, within the broader ZERO research and development programme  
 **Reporting period:** 2026  
-**Document version:** 0.1  
+**Document version:** 0.2  
 **Evidence status:** This document records the research direction and proposed methods. It does not invent experimental results, performance metrics, or completed milestones.
 
 ## Abstract
@@ -74,7 +74,9 @@ These are hypotheses to test, not findings.
 
 ## 6. Proposed system architecture
 
-The system separates intent capture, specification, generation, and verification. Each stage should produce an inspectable artefact and a record of its inputs and outputs.
+![ZERO CODE system architecture](../assets/zero-code-system-architecture.svg)
+
+The system separates intent capture, specification, generation, and verification. Each stage should produce an inspectable artefact and a record of its inputs and outputs. The diagram is a reference architecture, not evidence that each component has been implemented.
 
 ```mermaid
 flowchart TD
