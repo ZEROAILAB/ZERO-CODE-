@@ -1,6 +1,9 @@
 # ZERO CODE
 ### Build Everything With AI.
 
+![ZERO CODE — Build Everything With AI](assets/zero-code-hero.svg)
+
+
 ZERO CODE is an AI-assisted platform concept that aims to help anyone turn ideas into digital products using everyday language, without needing to write code. It is being designed with Nepal's entrepreneurs, students, small businesses, creators, and community organisations in mind.
 
 > Describe what you want to build. ZERO CODE helps turn that idea into a plan, a prototype, and a clear path toward launch.
@@ -38,6 +41,10 @@ Human idea → clear specification → generated product → human review → la
 A grocery shop owner might write in Nepali: "मलाई मेरो किराना पसलको लागि वेबसाइट चाहियो। सामानको सूची, मूल्य, र अर्डर गर्ने सुविधा राखिदिनुहोस्।"
 
 ZERO CODE should clarify the shop name, delivery area, and contact method; propose a catalogue and order form; ask the owner to review the plan; then generate a starter website and explain how to test it.
+
+## Research and development
+
+The 2026 research framework, research questions, proposed architecture, experimental methodology, evaluation measures, and evidence standards are documented in [Research and R&D 2026](research/RESEARCH_AND_RND_2026.md). This is a research plan; experimental findings will be added only when supported by recorded runs and verifiable evidence.
 
 ## Repository contents
 
