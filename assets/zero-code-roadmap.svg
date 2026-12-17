@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720">
+<rect width="1500" height="720" rx="26" fill="#20211f"/>
+<text x="80" y="90" fill="#b4b89c" font-family="Arial" font-size="22" letter-spacing="5">ZERO CODE / DEVELOPMENT ROADMAP</text>
+<text x="80" y="155" fill="#f3f1e9" font-family="Arial" font-size="48" font-weight="700">A staged path from research to release</text>
+<g font-family="Arial">
+<path d="M150 340H1350" stroke="#77796f" stroke-width="5"/>
+<g fill="#30312c" stroke="#b4b89c" stroke-width="3"><circle cx="170" cy="340" r="22"/><circle cx="460" cy="340" r="22"/><circle cx="750" cy="340" r="22"/><circle cx="1040" cy="340" r="22"/><circle cx="1330" cy="340" r="22"/></g>
+<g fill="#b4b89c" font-size="19" font-weight="700"><text x="170" y="285" text-anchor="middle">PHASE 0</text><text x="460" y="285" text-anchor="middle">PHASE 1</text><text x="750" y="285" text-anchor="middle">PHASE 2</text><text x="1040" y="285" text-anchor="middle">PHASE 3</text><text x="1330" y="285" text-anchor="middle">PHASE 4</text></g>
+<g fill="#f3f1e9" font-size="24" font-weight="700"><text x="170" y="405" text-anchor="middle">Foundation</text><text x="460" y="405" text-anchor="middle">Specification</text><text x="750" y="405" text-anchor="middle">Generator</text><text x="1040" y="405" text-anchor="middle">Quality</text><text x="1330" y="405" text-anchor="middle">Launch</text></g>
+<g fill="#c9c7bd" font-size="17" text-anchor="middle"><text x="170" y="455"><tspan x="170">Vision, architecture,</tspan><tspan x="170" dy="25">safety, validation</tspan></text><text x="460" y="455"><tspan x="460">Nepali + English</tspan><tspan x="460" dy="25">idea intake and brief</tspan></text><text x="750" y="455"><tspan x="750">Templates, code</tspan><tspan x="750" dy="25">and local preview</tspan></text><text x="1040" y="455"><tspan x="1040">Tests, revisions,</tspan><tspan x="1040" dy="25">export bundles</tspan></text><text x="1330" y="455"><tspan x="1330">Deployment guide,</tspan><tspan x="1330" dy="25">approval controls</tspan></text></g>
+</g>
+<text x="80" y="610" fill="#b4b89c" font-family="Arial" font-size="20">Progress rule: mark a milestone complete only when implementation and verification evidence are linked.</text>
+<text x="80" y="655" fill="#99988f" font-family="Arial" font-size="17">This roadmap visual represents planned phases; it does not imply that future milestones are already delivered.</text>
+</svg>
