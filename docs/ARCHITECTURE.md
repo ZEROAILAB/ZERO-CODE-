@@ -1,6 +1,10 @@
 # ZERO CODE: Architecture
 
-## Proposed system
+## Reference architecture
+
+![ZERO CODE system architecture](../assets/zero-code-system-architecture.svg)
+
+The diagram is a logical reference design. It separates client interaction, request control, intent understanding, specification, generation, isolated execution, persistence, and operations. It does not imply that these services are already implemented or deployed.
 
 ```mermaid
 flowchart TD
@@ -14,6 +18,20 @@ flowchart TD
     G --> H[User review and approval]
     H --> I[Export or deployment guide]
 ```
+
+## Component responsibilities
+
+| Layer | Responsibility |
+|---|---|
+| Builder interface | Collect requests, show questions, previews, and approvals |
+| Application API | Validate requests, authenticate users, enforce quotas |
+| Conversation orchestrator | Manage multi-step interactions and workflow state |
+| Product specification | Store structured requirements, constraints, and acceptance criteria |
+| Model adapter | Isolate provider-specific model interfaces |
+| Generation service | Combine approved specifications, templates, and model-assisted code |
+| Sandbox | Build and test generated projects in a restricted environment |
+| Persistence | Store project metadata, versions, and job state |
+| Operations | Manage secrets, logs, metrics, and audit events |
 
 ## Design principles
 - Keep model providers behind an adapter interface.
